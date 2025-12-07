@@ -1,0 +1,2 @@
+# -GORA
+Time for philosophy
